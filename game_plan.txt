@@ -1,0 +1,32 @@
+- go to waypoint
+    (read_waypoint)
+- start detecting for a person
+    (turn_to_guest)
+    requires yolo
+- if left to right choose the left most person
+    (turn_to_guest)
+    yolo
+- if right to left choose the right most person
+    (turn_to_guest)
+    yolo
+- center the person
+    (turn_to_guest)
+    yolo
+- take photo of the person
+    (get_feature)
+    yolo
+- use the photo to get the description
+    (get_feature)
+    gemini
+- compare descriptions
+    (get_feature)
+    gemini
+- store the id which is the angle from the starting orientation
+  to the current orientation together with the description
+    (get_feature)
+    json
+- continue searching for another person to the right
+    (turn_to_guest)
+    send command velocity and check that the change in orientation
+    is higher than minimum to prevent detecting the same guest twice
+
